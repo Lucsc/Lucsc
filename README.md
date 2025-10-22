@@ -48,11 +48,11 @@ J'aime dire que je reste un passioné du code même si l'IA est de plus en plus 
 
 ### 🎯 Objectifs actuels
 
-- 🧱 M’entraîner et apprendre de nouvelles technos
-- 🔍 Faire de la **veille technologique** régulière
-- 🚀 Devenir **meilleur en fullstack** (C# / Vue / .NET / Node.js)
-- ⚙️ Approfondir **Node.js** et les architectures modernes
-- 💡 Réaliser des **projets personnels** pour progresser et expérimenter
+- M’entraîner et apprendre de nouvelles technos
+- Faire de la **veille technologique** régulière
+- Devenir **meilleur en fullstack** (C# / Vue / .NET / Node.js)
+- Approfondir **Node.js** et les architectures modernes
+- Réaliser des **projets personnels** pour progresser et expérimenter
 
 ---
 
@@ -60,7 +60,7 @@ J'aime dire que je reste un passioné du code même si l'IA est de plus en plus 
 
 <p align="center">
   <a href="https://luc-schmitt.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visiter_mon_site_web-3b82f6?style=for-the-badge&logo=netlify&logoColor=white" alt="Site web de Luc Schmitt" />
+    <img src="https://img.shields.io/badge/Visiter_mon_site_web-3b82f6?style=for-the-badge&logo=netlify&logoColor=white" alt="Site web de Luc Schmitt" />
   </a>
 </p>
 
